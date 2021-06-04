@@ -4,7 +4,7 @@ Christian Berggren Bäckström 03/06-2021
 
 ## Inledning
 
-Detta var ett slurprojekt där ett program skulle skapas med syfte att ihopkoppla antigen kommunikation via internet eller att integrera en databas i projektet. För detta projekt valde jag att göra ett spel som highscore med highscore namn skulle sparas i databas. Man skulle sedan kunna kolla de top 10 bästa highscorsen med tillhörande namn. Jag valde att göra ett clicker spel för att enkelt kunna få poäng vilket skulle vara mängden pengar spelaren har när programmet stängs ner. Jag började med att planera hur spelet skulle funka och sedan gjorde ett klassdiagram över spelet. Sedan började att koda ihop en väldigt simpel grund bas till spelet för att sedan integrera databasen.
+Detta var ett slutprojekt där ett program skulle skapas med syfte att ihopkoppla antigen kommunikation via internet eller att integrera en databas i projektet. För detta projekt valde jag att göra ett spel som highscore med highscore namn skulle sparas i databas. Man skulle sedan kunna kolla de top 10 bästa highscorsen med tillhörande namn. Jag valde att göra ett clicker spel för att enkelt kunna få poäng vilket skulle vara mängden pengar spelaren har när programmet stängs ner. Jag började med att planera hur spelet skulle funka och sedan gjorde ett klassdiagram över spelet. Sedan började att koda ihop en väldigt simpel grund bas till spelet för att sedan integrera databasen.
 
 ## Bakgrund
 
